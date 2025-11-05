@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Firebase v8.3.3 Scripts -->
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+</head>
+
+<body>
+  <!-- Welcome Screen -->
+  <section id="welcome" class="welcome">
+    <div class="welcome-content">
+      <h1>🎓 Welcome to Quiz App</h1>
+      <p>Test your knowledge — are you ready?</p>
+      <button id="startBtn" class="btn start-btn">Start Quiz 🚀</button>
+    </div>
+  </section>
+
+  <!-- Quiz Screen -->
+  <section id="quiz" class="quiz hidden">
+    <h2 id="questionText">Question text here</h2>
+    <div id="options" class="options"></div>
+    <button id="nextBtn" class="btn next-btn hidden">Next ➡️</button>
+  </section>
+
+  <!-- Result Screen -->
+  <section id="result" class="result hidden">
+    <h2>🎉 Quiz Completed!</h2>
+    <p id="scoreText">Your Score: 0 / 0</p>
+    <button id="restartBtn" class="btn restart-btn">Restart 🔄</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
